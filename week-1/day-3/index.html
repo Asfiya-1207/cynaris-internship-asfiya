@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 1 Day 3 - ES6+ Basics</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background: #f3f4f6;
+        color: #1f2937;
+        max-width: 850px;
+        margin: 40px auto;
+        padding: 20px;
+      }
+
+      h1 {
+        color: #4f46e5;
+      }
+
+      .panel {
+        background: white;
+        padding: 22px;
+        margin: 20px 0;
+        border-radius: 12px;
+        box-shadow: 0 3px 12px #0000000d;
+      }
+
+      input,
+      select,
+      button {
+        padding: 11px;
+        margin: 5px 4px 5px 0;
+        border: 1px solid #d1d5db;
+        border-radius: 6px;
+        font-size: 15px;
+      }
+
+      button {
+        background: #4f46e5;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #3730a3;
+      }
+
+      .employee {
+        padding: 13px;
+        margin: 10px 0;
+        background: #eef2ff;
+        border-radius: 8px;
+      }
+
+      .muted {
+        color: #6b7280;
+      }
+      #summary {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>JavaScript ES6+ Basics</h1>
+    <p class="muted">
+      Week 1 – Day 3 | Arrow Functions, Array Methods and Destructuring
+    </p>
+
+    <section class="panel">
+      <h2>Employee Directory</h2>
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search employee name..."
+        aria-label="Search employees"
+      />
+
+      <select id="departmentFilter" aria-label="Filter by department">
+        <option value="All">All Departments</option>
+        <option value="Development">Development</option>
+        <option value="Design">Design</option>
+        <option value="Testing">Testing</option>
+      </select>
+
+      <button id="resetButton">Reset Filters</button>
+
+      <p id="summary" aria-live="polite"></p>
+      <div id="employeeList" aria-live="polite"></div>
+    </section>
+
+    <section class="panel">
+      <h2>ES6+ Array Method Results</h2>
+      <p id="methodResults"></p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

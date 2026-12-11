@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e8e7ff" />
+    <meta
+      name="description"
+      content="Zephora — discover live weather and forecasts through a dreamy sky-inspired experience."
+    />
+    <title>Zephora — Your Sky, Your Story</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Zephora home">
+          <span class="brand-symbol">✳</span>
+          <span>zephora<span class="brand-dot">.</span></span>
+        </a>
+
+        <p class="topbar-note">YOUR LITTLE WINDOW TO THE SKY</p>
+      </header>
+
+      <main>
+        <section class="welcome-section">
+          <p class="eyebrow">A BREATH OF FRESH AIR</p>
+
+          <h1>Every sky tells<br />a <span>story.</span></h1>
+
+          <p class="welcome-text">
+            Find your city's weather, follow the clouds, and discover the beauty
+            of every forecast.
+          </p>
+
+          <form id="search-form" class="search-form">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+
+            <label class="visually-hidden" for="city-input">
+              Enter a city name
+            </label>
+
+            <input
+              type="text"
+              id="city-input"
+              placeholder="Where are we exploring today?"
+              autocomplete="off"
+              required
+            />
+
+            <button type="submit" id="search-button">
+              Explore <span aria-hidden="true">↗</span>
+            </button>
+          </form>
+
+          <p
+            id="status"
+            class="status-message"
+            role="status"
+            aria-live="polite"
+          >
+            Your next sky story is just a search away.
+          </p>
+        </section>
+
+        <section id="weather-section" class="weather-section" hidden>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">YOUR SKY RIGHT NOW</p>
+              <h2 id="weather-city">Your City</h2>
+              <p id="weather-date" class="muted-text"></p>
+            </div>
+
+            <span
+              id="weather-emoji"
+              class="weather-illustration"
+              aria-hidden="true"
+              >☀️</span
+            >
+          </div>
+
+          <article class="current-weather-card">
+            <div class="temperature-block">
+              <p id="weather-description" class="weather-description">
+                Discovering your weather...
+              </p>
+
+              <p class="temperature">
+                <span id="temperature-value">--</span><span>°C</span>
+              </p>
+
+              <p class="feels-like">
+                Feels like <span id="feels-like">--</span>°C
+              </p>
+            </div>
+
+            <p class="weather-mood">A little weather update, just for you ✨</p>
+          </article>
+
+          <section class="details-section">
+            <div class="section-heading compact-heading">
+              <div>
+                <p class="eyebrow">THE LITTLE DETAILS</p>
+                <h2>Atmosphere</h2>
+              </div>
+            </div>
+
+            <div class="details-grid">
+              <article class="detail-card">
+                <span class="detail-icon" aria-hidden="true">💧</span>
+                <p>Humidity</p>
+                <strong><span id="humidity-value">--</span>%</strong>
+              </article>
+
+              <article class="detail-card">
+                <span class="detail-icon" aria-hidden="true">🍃</span>
+                <p>Wind speed</p>
+                <strong><span id="wind-value">--</span> km/h</strong>
+              </article>
+
+              <article class="detail-card">
+                <span class="detail-icon" aria-hidden="true">🌡️</span>
+                <p>Feels like</p>
+                <strong><span id="feels-detail">--</span>°C</strong>
+              </article>
+
+              <article class="detail-card">
+                <span class="detail-icon" aria-hidden="true">🌥️</span>
+                <p>Cloud cover</p>
+                <strong><span id="cloud-value">--</span>%</strong>
+              </article>
+            </div>
+          </section>
+
+          <section class="forecast-section">
+            <div class="section-heading compact-heading">
+              <div>
+                <p class="eyebrow">A GLIMPSE AHEAD</p>
+                <h2>Coming days</h2>
+              </div>
+            </div>
+
+            <div id="forecast-grid" class="forecast-grid">
+              <p class="muted-text">Your forecast will appear here.</p>
+            </div>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Made with a little wonder and lots of sky <span>✦</span></p>
+        <p>ZEPhora · YOUR SKY, YOUR STORY</p>
+      </footer>
+    </div>
+  </body>
+</html>
