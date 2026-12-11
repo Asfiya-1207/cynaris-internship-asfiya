@@ -1,3 +1,11 @@
+# Zephora ☁️
+
+### Every sky tells a story.
+
+🌐 **Live Website:** [Open Zephora](https://asfiya-1207.github.io/cynaris-internship-asfiya/week-2/day-5/)
+
+A dreamy, responsive weather application that lets users explore real-time weather conditions and forecasts for cities around the world.
+
 # ☁️ Zephora — Every Sky Tells a Story
 
 Zephora is a dreamy, responsive weather application that lets users explore current weather conditions and a five-day forecast for cities around the world.
