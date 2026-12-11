@@ -56,3 +56,21 @@ Created as part of the Week 2 Day 5 frontend development internship task.
 ---
 
 _Zephora — a little window into the world's weather._ 💜
+
+## 📸 Screenshots
+
+### 🖥️ Desktop View
+
+![Zephora Desktop View](screenshots/home.png)
+
+### 🌤️ City Search Results
+
+![Zephora City Search Results](screenshots/city.png)
+
+### 📅 Weather Forecast
+
+![Zephora Weather Forecast](screenshots/forecast.png)
+
+### 📱 Mobile View
+
+![Zephora Mobile View](screenshots/mobile.png)
