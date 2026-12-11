@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic To-Do List | Week 2 Day 4</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="todo-container">
+      <header class="header">
+        <p class="eyebrow">WEEK 2 · DAY 4</p>
+        <h1>My To-Do List</h1>
+        <p class="subtitle">Small steps make big progress.</p>
+      </header>
+
+      <form id="todo-form">
+        <label for="task-input">What needs to get done?</label>
+        <div class="input-group">
+          <input
+            type="text"
+            id="task-input"
+            placeholder="Enter a new task..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" id="add-button">Add Task</button>
+        </div>
+      </form>
+
+      <section class="task-section">
+        <div class="task-heading">
+          <h2>Your Tasks</h2>
+          <span id="task-count">0 tasks</span>
+        </div>
+
+        <p id="empty-message">No tasks yet. Add your first task above!</p>
+        <ul id="task-list" aria-label="To-do tasks"></ul>
+      </section>
+
+      <footer>
+        <p id="progress-message">You've got this!</p>
+        <button type="button" id="clear-completed">Clear Completed</button>
+      </footer>
+    </main>
+  </body>
+</html>
