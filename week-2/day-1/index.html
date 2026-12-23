@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced CSS | Week 2 Day 1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a href="#home" class="logo">Style<span>Lab.</span></a>
+
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#animations">Animations</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <button
+        class="theme-toggle"
+        id="themeToggle"
+        type="button"
+        aria-label="Switch to dark theme"
+        aria-pressed="false"
+      >
+        <span id="themeIcon" aria-hidden="true">🌙</span>
+        <span id="themeText">Dark mode</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">WEEK 02 · DAY 01</p>
+          <h1>Small details.<br /><span>Beautiful experiences.</span></h1>
+          <p class="hero-description">
+            Exploring advanced CSS through themes, motion, decorative details,
+            and smooth navigation.
+          </p>
+          <a href="#features" class="primary-button">Explore components ↓</a>
+        </div>
+
+        <div class="hero-card" aria-label="CSS preview card">
+          <div class="card-top">
+            <span class="status-dot"></span>
+            <span>CSS PLAYGROUND</span>
+            <span class="card-symbol">✦</span>
+          </div>
+          <div class="preview-orb" aria-hidden="true">CSS</div>
+          <h2>Design in motion</h2>
+          <p>Powered by custom properties and keyframes.</p>
+          <div class="mini-bars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-heading">
+          <p class="eyebrow">01 — CUSTOM PROPERTIES</p>
+          <h2>A theme for every mood.</h2>
+          <p>
+            Use the theme switch in the navigation to change the page colors.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon">🎨</span>
+            <h3>Theme variables</h3>
+            <p>
+              Reusable CSS variables make color changes consistent across the
+              UI.
+            </p>
+            <span class="tag">CSS variables</span>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">✨</span>
+            <h3>Visual details</h3>
+            <p>Pseudo-elements add decoration without extra HTML elements.</p>
+            <span class="tag">Pseudo-elements</span>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">⚡</span>
+            <h3>Smooth motion</h3>
+            <p>Transitions and keyframes bring the interface to life.</p>
+            <span class="tag">Animations</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section animation-section" id="animations">
+        <div class="section-heading">
+          <p class="eyebrow">02 — CSS ANIMATIONS</p>
+          <h2>Loading, made interesting.</h2>
+          <p>These animations run using CSS without JavaScript.</p>
+        </div>
+
+        <div class="animation-grid">
+          <article class="animation-card">
+            <h3>Loading spinner</h3>
+            <div class="spinner" role="status">
+              <span class="visually-hidden">Loading</span>
+            </div>
+            <p class="animation-caption">Rotating with @keyframes</p>
+          </article>
+
+          <article class="animation-card">
+            <h3>Progress indicator</h3>
+            <div
+              class="progress-track"
+              role="progressbar"
+              aria-label="Demonstration progress"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="75"
+            >
+              <div class="progress-fill"></div>
+            </div>
+            <p class="animation-caption">Animated width using CSS</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-panel">
+          <p class="eyebrow">03 — DETAILS THAT MATTER</p>
+          <h2>More polish.<br />Less clutter.</h2>
+          <p>
+            Decorative pseudo-elements, sticky navigation, and smooth scrolling
+            help create a more refined web experience.
+          </p>
+          <a href="#home" class="primary-button">Back to top ↑</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>StyleLab. · Synaris Internship · Week 2 Day 1</p>
+    </footer>
+
+    <script>
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = document.getElementById("themeIcon");
+      const themeText = document.getElementById("themeText");
+
+      themeToggle.addEventListener("click", () => {
+        const isDark = document.body.classList.toggle("dark-theme");
+
+        themeIcon.textContent = isDark ? "☀️" : "🌙";
+        themeText.textContent = isDark ? "Light mode" : "Dark mode";
+        themeToggle.setAttribute("aria-pressed", String(isDark));
+        themeToggle.setAttribute(
+          "aria-label",
+          isDark ? "Switch to light theme" : "Switch to dark theme",
+        );
+      });
+    </script>
+  </body>
+</html>
