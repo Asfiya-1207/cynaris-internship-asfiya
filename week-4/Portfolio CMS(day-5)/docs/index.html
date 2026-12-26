@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Portfolio CMS</title>
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background: #f4f6fb;
+                color: #1e293b;
+            }
+            header {
+                background: #172554;
+                color: white;
+                padding: 24px 8%;
+            }
+            main {
+                max-width: 900px;
+                margin: 50px auto;
+                padding: 24px;
+            }
+            .card {
+                background: white;
+                padding: 28px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #00000010;
+            }
+            a {
+                display: inline-block;
+                margin: 10px 12px 0 0;
+                padding: 12px 18px;
+                border-radius: 8px;
+                background: #2563eb;
+                color: white;
+                text-decoration: none;
+            }
+            .note {
+                color: #64748b;
+                line-height: 1.6;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Portfolio CMS</h1>
+            <p>Portfolio Project Management</p>
+        </header>
+        <main>
+            <section class="card">
+                <h2>Manage Your Projects</h2>
+                <p>
+                    A Laravel-based Portfolio CMS for creating, organizing,
+                    viewing, and managing portfolio projects.
+                </p>
+                <a href="https://github.com/">GitHub</a>
+                <p class="note">
+                    This is the static GitHub Pages frontend. Login, database
+                    operations, and project management require a separately
+                    hosted Laravel backend.
+                </p>
+            </section>
+        </main>
+    </body>
+</html>
