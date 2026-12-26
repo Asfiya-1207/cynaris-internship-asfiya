@@ -12,8 +12,20 @@ RUN npm run build
 FROM php:8.3-apache-bookworm
 
 RUN apt-get update && apt-get install -y \
-    git unzip libzip-dev libonig-dev libsqlite3-dev \
-    && docker-php-ext-install pdo_sqlite mbstring bcmath exif pcntl zip \
+    git \
+    unzip \
+    libzip-dev \
+    libonig-dev \
+    libsqlite3-dev \
+    libxml2-dev \
+    && docker-php-ext-install \
+       dom \
+       pdo_sqlite \
+       mbstring \
+       bcmath \
+       exif \
+       pcntl \
+       zip \
     && a2enmod rewrite \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
@@ -30,8 +42,11 @@ ENV DB_DATABASE=/var/www/html/database/database.sqlite
 
 RUN composer install --no-dev --optimize-autoloader --no-interaction \
     && touch database/database.sqlite \
-    && mkdir -p storage/framework/cache storage/framework/sessions \
-       storage/framework/views bootstrap/cache \
+    && mkdir -p \
+       storage/framework/cache \
+       storage/framework/sessions \
+       storage/framework/views \
+       bootstrap/cache \
     && chown -R www-data:www-data storage bootstrap/cache database \
     && chmod -R 775 storage bootstrap/cache database \
     && sed -i 's|/var/www/html|/var/www/html/public|g' \
