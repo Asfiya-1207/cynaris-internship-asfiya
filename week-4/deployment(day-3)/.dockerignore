@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+vendor/
+vendor_backup_day5/
+node_modules/
+.phpunit.result.cache
+database/*.sqlite
+database/*.sqlite-*
