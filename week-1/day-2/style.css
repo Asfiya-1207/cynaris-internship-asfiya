@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* Flexbox navigation */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 8%;
+  background: #ffffff;
+  box-shadow: 0 2px 12px #0000000d;
+}
+
+.logo {
+  color: #5b4bdb;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #334155;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #5b4bdb;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: linear-gradient(135deg, #e9e7ff, #e0f2fe);
+}
+
+.tagline {
+  color: #5b4bdb;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin: 12px 0;
+}
+
+.hero p {
+  margin-bottom: 18px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: #5b4bdb;
+  color: white;
+  text-decoration: none;
+  transition:
+    background 0.3s,
+    transform 0.3s;
+}
+
+.button:hover {
+  background: #4033aa;
+  transform: translateY(-3px);
+}
+
+/* CSS Grid: three columns */
+.features {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.section-description {
+  margin: 8px 0 30px;
+  color: #64748b;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  text-align: left;
+}
+
+.card {
+  padding: 28px;
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px #00000008;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s,
+    border-color 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px #5b4bdb20;
+  border-color: #a5b4fc;
+}
+
+.number {
+  color: #5b4bdb;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.card h3 {
+  margin: 12px 0 8px;
+}
+
+.card p,
+.about p {
+  color: #64748b;
+}
+
+/* Flexbox + Grid page layout */
+.about {
+  margin: 0 8% 60px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #ffffff;
+  border-radius: 14px;
+}
+
+footer {
+  padding: 22px;
+  background: #1e293b;
+  color: white;
+  text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 60px 16px;
+  }
+
+  .features {
+    padding: 45px 6%;
+  }
+
+  .about {
+    margin: 0 6% 40px;
+    padding: 22px;
+  }
+}
