@@ -194,3 +194,67 @@ Update the screenshot references to match the files included in your repository.
 - Implementing pagination and CSRF protection.
 - Managing PHP dependencies with Composer.
 - Using Git and GitHub for version control and code submission.
+
+
+
+## Day 6 — CI/CD with GitHub Actions and Docker
+
+### Project Overview
+A Laravel CRUD application for managing posts, containerized with Docker and automated using GitHub Actions for continuous integration and delivery.
+
+### Technologies Used
+- **Backend:** PHP 8.4, Laravel 13
+- **Frontend:** Blade templates, CSS, JavaScript, Vite
+- **Database:** SQLite
+- **Containerization:** Docker
+- **CI/CD:** GitHub Actions
+- **Container Registry:** Docker Hub
+- **Deployment Platform:** Render
+
+### Features
+- Create, view, edit, and delete posts.
+- Validate post input.
+- Manage post authors and comments.
+- Use Laravel migrations to manage database structure.
+- Package the application in a Docker image.
+- Automatically run tests and build frontend assets through GitHub Actions.
+- Publish Docker images to Docker Hub after successful pipeline execution.
+- Deploy the containerized application to Render.
+
+### CI/CD Pipeline
+The GitHub Actions workflow (`.github/workflows/day6-ci-cd.yml`) automates the following steps:
+
+1. Check out the repository.
+2. Set up PHP and Node.js.
+3. Install PHP and frontend dependencies.
+4. Build frontend assets using Vite.
+5. Run Laravel automated tests.
+6. Build the Docker image.
+7. Publish the image to Docker Hub when the tests pass.
+
+The pipeline completed successfully.
+
+### Docker Hub
+- **Repository:** `asfiyathareem12/day6-crud-app`
+- **Tags:** `latest` and commit SHA
+- **Purpose:** Store versioned Docker images for deployment.
+
+### Deployment
+- **Platform:** Render
+- **Live application:** https://day6-crud-app-latest.onrender.com/posts
+- **Status:** Deployed; the live posts page is accessible.
+
+### Testing and Verification
+- Laravel tests executed successfully in the CI/CD workflow.
+- Frontend production build completed in the workflow.
+- Docker image published successfully to Docker Hub.
+- Render service reports a Live status.
+- The live application should be checked for post creation and author assignment.
+
+### Notes and Limitations
+- The application uses SQLite. Data persistence depends on the hosting storage configuration and may not survive container replacement if stored only in ephemeral storage.
+- The application uses an author user ID to associate posts with users. The database used by Render is separate from the local development database.
+- Environment secrets, including `APP_KEY` and Docker Hub credentials, should be configured securely and never committed to the repository.
+
+### Conclusion
+This task demonstrates containerization of a Laravel application with Docker, automated testing and frontend builds using GitHub Actions, publishing versioned Docker images to Docker Hub, and deploying the application to Render.
